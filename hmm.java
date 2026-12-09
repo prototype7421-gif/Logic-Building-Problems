@@ -85,5 +85,18 @@ tit.add(2);
      System.out.println("the unique number is" + num);
     }
   }
+         HashMap<Integer,String>raand= new HashMap<>();
+    raand.put(101,"anurag");
+    raand.put(102,"samarth");
+    raand.put(104, "prince");
+    raand.put(103, "jhalak");
+    raand.put(103, "ninad");
+    raand.put(103,"arnavi");
+    raand.putIfAbsent(106, "prateek");
+    raand.getOrDefault(103,"not found");
+    for(Map.Entry<Integer,String> entry : raand.entrySet()){
+        System.out.println(entry.getKey() + ":" + entry.getValue());
+        
+    }
     }
   }
